@@ -2,7 +2,7 @@
   "name": "@nuxt-dev/medium-zoom",
   "type": "module",
   "version": "0.1.0",
-  "packageManager": "pnpm@12.23.0",
+  "packageManager": "pnpm@12.28.0",
   "description": "MediumZoom integrated for Nuxt",
   "keywords": [
     "image",
@@ -68,18 +68,18 @@
     "@nuxt/eslint-config": "^1.17.0",
     "@nuxt/module-builder": "^1.0.4",
     "@nuxt/schema": "catalog:",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "bumpp": "^12.3.0",
-    "eslint": "^10.15.0",
+    "eslint": "^10.16.0",
     "husky": "^9.1.7",
     "nano-staged": "^1.0.2",
     "npm-run-all2": "^9.1.0",
     "nuxt": "catalog:",
-    "oxfmt": "^0.79.0",
+    "oxfmt": "^0.82.0",
     "premove": "^4.0.0",
     "typescript": "^6.0.3",
     "vitest": "catalog:",
-    "vue": "^3.5.46"
+    "vue": "^3.5.47"
   },
   "nano-staged": {
     "*.{js,ts,mjs,tsx,vue,md,svg,yml,yaml,json}": "eslint --fix",
